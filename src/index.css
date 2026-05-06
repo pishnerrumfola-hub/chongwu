@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: hsl(40 60% 98%);
+  --color-foreground: hsl(20 14.3% 4.1%);
+  --color-card: hsl(0 0% 100%);
+  --color-card-foreground: hsl(20 14.3% 4.1%);
+  --color-popover: hsl(0 0% 100%);
+  --color-popover-foreground: hsl(20 14.3% 4.1%);
+  --color-primary: hsl(15 90% 64%);
+  --color-primary-foreground: hsl(60 9.1% 97.8%);
+  --color-secondary: hsl(142 45% 55%);
+  --color-secondary-foreground: hsl(24 9.8% 10%);
+  --color-muted: hsl(20 14% 90%);
+  --color-muted-foreground: hsl(25 5.3% 44.7%);
+  --color-accent: hsl(48 100% 60%);
+  --color-accent-foreground: hsl(24 9.8% 10%);
+  --color-destructive: hsl(0 84.2% 60.2%);
+  --color-destructive-foreground: hsl(60 9.1% 97.8%);
+  --color-border: hsl(20 5.9% 90%);
+  --color-input: hsl(20 5.9% 90%);
+  --color-ring: hsl(15 90% 64%);
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+
+  --font-sans: "Inter", "ZCOOL XiaoWei", "Microsoft YaHei", sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+  }
+}
+
+@layer components {
+  .btn-push {
+    @apply relative transition-all duration-75 active:translate-y-1;
+    box-shadow: 0 6px 0 hsl(15 90% 45%);
+  }
+  .btn-push:active {
+    box-shadow: 0 2px 0 hsl(15 90% 45%);
+  }
+
+  .btn-push-secondary {
+    @apply relative transition-all duration-75 active:translate-y-1;
+    box-shadow: 0 6px 0 hsl(142 45% 40%);
+  }
+  .btn-push-secondary:active {
+    box-shadow: 0 2px 0 hsl(142 45% 40%);
+  }
+
+  .btn-push-accent {
+    @apply relative transition-all duration-75 active:translate-y-1;
+    box-shadow: 0 6px 0 hsl(48 100% 45%);
+  }
+  .btn-push-accent:active {
+    box-shadow: 0 2px 0 hsl(48 100% 45%);
+  }
+
+  .card-sticker {
+    box-shadow: 0 8px 0 rgba(0, 0, 0, 0.06);
+    @apply transition-transform hover:-translate-y-1;
+  }
+}
